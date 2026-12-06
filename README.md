@@ -20,9 +20,20 @@ BSIT graduate specializing in Web Development, with a 500-hour IT internship. I 
 ![HTML5](https://img.shields.io/badge/HTML5-1A1B27?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-1A1B27?style=flat-square&logo=css3&logoColor=1572B6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1A1B27?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-1A1B27?style=flat-square&logo=typescript&logoColor=3178C6)
 ![PHP](https://img.shields.io/badge/PHP-1A1B27?style=flat-square&logo=php&logoColor=777BB4)
 ![SQL](https://img.shields.io/badge/SQL-1A1B27?style=flat-square&logo=mysql&logoColor=4479A1)
+![MySQL](https://img.shields.io/badge/MySQL-1A1B27?style=flat-square&logo=mysql&logoColor=4479A1)
 ![React](https://img.shields.io/badge/React-1A1B27?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1A1B27?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Vite](https://img.shields.io/badge/Vite-1A1B27?style=flat-square&logo=vite&logoColor=646CFF)
+![Express](https://img.shields.io/badge/Express-1A1B27?style=flat-square&logo=express&logoColor=FFFFFF)
+
+**Python & Desktop Development**
+
+![Python](https://img.shields.io/badge/Python-1A1B27?style=flat-square&logo=python&logoColor=3776AB)
+![Tkinter](https://img.shields.io/badge/Tkinter-1A1B27?style=flat-square)
+![PySide6](https://img.shields.io/badge/PySide6-1A1B27?style=flat-square&logo=qt&logoColor=41CD52)
 
 **Design & Tools**
 
