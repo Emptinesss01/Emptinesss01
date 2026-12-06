@@ -41,7 +41,7 @@ BSIT graduate specializing in Web Development, with a 500-hour IT internship. I 
 
 - **Smart Log** — QR-based visitor log system developed for a school.
 - **Sortly** — File organization application.
-- **PennyTrack** — Expense tracking application built with React.js.
+- **paldodododo** — Expense tracking application built with React.js.
 - **Help Desk Ticketing System** — IT support portfolio project.
 
 ## Experience
@@ -65,8 +65,13 @@ BSIT graduate specializing in Web Development, with a 500-hour IT internship. I 
 
 ## Contact
 
-- **GitHub:** [Emptinesss01](https://github.com/Emptinesss01)
-- **LinkedIn:** [YOUR_LINKEDIN_PROFILE](https://www.linkedin.com/in/jayle-javerick-talplacido-588340289/)
+<div align="center">
+
+<a href="https://github.com/Emptinesss01"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&logo=github&logoColor=FFFFFF" /></a>
+<a href="https://www.linkedin.com/in/jayle-javerick-talplacido-588340289/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1A1B27?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+
+</div>
+
 ---
 
 <div align="center">
