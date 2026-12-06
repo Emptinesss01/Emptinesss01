@@ -58,8 +58,8 @@ BSIT graduate specializing in Web Development, with a 500-hour IT internship. I 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Emptinesss01&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emptinesss01&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Emptinesss01&theme=tokyonight" alt="GitHub statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Emptinesss01&theme=tokyonight" alt="Top languages by repository" />
 
 </div>
 
