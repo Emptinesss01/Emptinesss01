@@ -1,16 +1,76 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Emptinesss01/Emptinesss01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# J.J Talplacido
+### IT Generalist · Web Development Graduate
 
-Here are some ideas to get you started:
+`PLAYER PROFILE` &nbsp;|&nbsp; `IT SUPPORT` &nbsp;|&nbsp; `WEB DEVELOPMENT`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## About Me
+
+BSIT graduate specializing in Web Development, with a 500-hour IT internship. I bring hands-on experience in technical support, troubleshooting, and basic system testing—and I’m working toward my first professional IT role.
+
+## Tech Arsenal
+
+**Web Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-1A1B27?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-1A1B27?style=flat-square&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-1A1B27?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-1A1B27?style=flat-square&logo=php&logoColor=777BB4)
+![SQL](https://img.shields.io/badge/SQL-1A1B27?style=flat-square&logo=mysql&logoColor=4479A1)
+![React](https://img.shields.io/badge/React-1A1B27?style=flat-square&logo=react&logoColor=61DAFB)
+
+**Design & Tools**
+
+![Figma](https://img.shields.io/badge/Figma-1A1B27?style=flat-square&logo=figma&logoColor=F24E1E)
+![Lunacy](https://img.shields.io/badge/Lunacy-1A1B27?style=flat-square)
+![Git](https://img.shields.io/badge/Git-1A1B27?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-1A1B27?style=flat-square&logo=github&logoColor=FFFFFF)
+
+**IT Support**
+
+`Windows Installation & Troubleshooting` · `Hardware & Software Support` · `Printer & Scanner Support`<br>
+`Basic Networking & RJ45 Termination` · `Preventive Maintenance` · `Documentation & Inventory`<br>
+`Basic System Testing & Debugging`
+
+## Quest Log
+
+- **Smart Log** — QR-based visitor log system developed for a school.
+- **Sortly** — File organization application.
+- **PennyTrack** — Expense tracking application built with React.js.
+- **Help Desk Ticketing System** — IT support portfolio project.
+
+## Experience
+
+**IT Intern · NEECO** — *500-hour internship*
+
+- Troubleshot computer hardware and software; reformatted computers and installed Windows.
+- Supported printers, scanners, and network connectivity.
+- Tested the E-Diskonek system, assisted with bug fixes, and supported feature work.
+- Performed preventive maintenance on computers and office equipment.
+- Maintained technical documentation and inventory.
+
+## Player Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Emptinesss01&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emptinesss01&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+
+</div>
+
+## Contact
+
+- **GitHub:** [Emptinesss01](https://github.com/Emptinesss01)
+- **LinkedIn:** [YOUR_LINKEDIN_PROFILE](https://www.linkedin.com/in/jayle-javerick-talplacido-588340289/)
+---
+
+<div align="center">
+
+`END OF PROFILE` · Open to the next quest: my first professional IT role.
+
+</div>
